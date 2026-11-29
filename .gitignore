@@ -1,0 +1,52 @@
+# Byte-compiled / Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+
+# Large rendered Shorts, raw VOD slices, and audio/caption caches
+*.mp4
+*.mkv
+*.mov
+*.webm
+*.m4a
+*.mp3
+*.wav
+*.vtt
+*.ass
+*.srt
+
+# ML model weights (u2net_human_seg.onnx is ~176 MB — place locally when needed)
+*.onnx
+
+# Working directories & temporary render frames
+work_*/
+thumb_4k_frames/
+tframes/
+thumb_src/
+ref_*/
+segs/
+v*_segs/
+
+# Temporary debug previews & raw VOD JSON dumps
+rev_*.jpg
+check_*.jpg
+clean_*.jpg
+crop_*.jpg
+game_*.jpg
+kai_*.jpg
+sample_*
+test_*
+verify_*
+thumb_face_*.jpg
+thumb_game_*.jpg
+thumb_raw_*.jpg
+c3_*.jpg
+c3_*.png
+_test_*.png
+_test_*.jpg
+_u2net_*.png
+_u2net_*.jpg
+new_vid_meta.json
